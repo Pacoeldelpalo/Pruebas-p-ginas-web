@@ -1,1 +1,3 @@
-# Pruebas-p-ginas-web
+This is my web creation journal.
+
+The purpose of the repository is to create a time mark of my improvement and webpages.
